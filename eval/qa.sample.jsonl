@@ -1,0 +1,2 @@
+{"question":"What is the refund policy?","expected_sources":["policy.pdf"]}
+{"question":"What are the support hours?","expected_sources":["faq.txt"]}
